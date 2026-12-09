@@ -34,6 +34,7 @@ Dokumentasi perjalanan belajar coding dari fondasi (level Maba) menuju **Junior 
 | Day | Tanggal | Topik | Folder / File | Catatan Singkat |
 | :---: | :--- | :--- | :--- | :--- |
 | 0 | 2026-12-09 | Setup Git, SSH Key & GitHub repo | `README.md`, `GIT_CHEATSHEET.md` | Inisialisasi workspace belajar di Fedora |
+| 1 | 2026-12-09 | JS Dasar: `const`/`let`, tipe data, template literal | `01-js-dasar/day1-variabel.js`, `day1-tugas.js` | Latihan struk check-in hotel & mini-tugas rekap harian ShopeeFood + first solo `git push` |
 
 ---
 

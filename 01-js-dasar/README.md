@@ -7,7 +7,7 @@ node nama-file.js
 ```
 
 ## Daftar Modul
-- [ ] Day 1: `console.log`, variabel (`let`, `const`), tipe data, template literal
+- [x] Day 1: `console.log`, variabel (`let`, `const`), tipe data, template literal (`day1-variabel.js`, `day1-tugas.js`)
 - [ ] Day 2: Operator aritmatika, perbandingan, logika
 - [ ] Day 3: Percabangan (`if`, `else if`, `else`, `switch`)
 - [ ] Day 4: Perulangan (`for`, `while`)
